@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "firstName": "Amina",
+    "lastName": "Diallo",
+    "imageUrl": "https://via.placeholder.com/250",
+    "email": "amina.diallo@example.com",
+    "contactNumber": "0123456789",
+    "salary": "45000",
+    "address": "12 Rue Exemple, Paris",
+    "dob": "1995-04-12",
+    "age": 31
+  }
+]
